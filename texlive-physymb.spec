@@ -6,10 +6,10 @@
 # catalog-version 0.2
 Name:		texlive-physymb
 Version:	0.2
-Release:	13
+Release:	14
 Summary:	Assorted macros for Physicists
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/latex/contrib/physymb
+URL:		https://ctan.org/pkg/physymb
 License:	LPPL1.3
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/physymb.tar.xz
 Source1:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/physymb.doc.tar.xz
